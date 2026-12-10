@@ -1,0 +1,323 @@
+@import "tailwindcss";
+
+/* Brand accent scale: violet, matched to the AlAinI logo. */
+/* @theme inline {
+  --color-amber-50: #f5f0fe;
+  --color-amber-100: #e9ddfb;
+  --color-amber-200: #E9DDFB;
+  --color-amber-300: #c0a1f2;
+  --color-amber-400: #a77bed;
+  --color-amber-500: var(--color-gold);
+  --color-amber-600: var(--color-gold-hover);
+  --color-amber-700: #7542C8;
+  --color-amber-800: #5C329E;
+  --color-amber-900: #462676;
+  --color-amber-950: #2E194E;
+}
+
+:root {
+  color-scheme: light;
+  --color-ink: #211d27;
+  --color-ink-soft: #5f5968;
+  --color-navy: #2b1d3b;
+  --color-navy-deep: #1b1228;
+  --color-gold: #9A63EE;
+  --color-gold-hover: #8547DD;
+  --color-paper: #f8f6fc;
+  --color-surface: #ffffff;
+  --color-line: #e8e2f1;
+  --color-muted: #797182;
+  --color-focus: #9A63EE;
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-body: var(--font-inter), Arial, sans-serif;
+  --font-arabic-body: var(--font-arabic), var(--font-inter), Arial, sans-serif;
+  --container-width: 76rem;
+  --radius-card: 0.75rem;
+  --radius-button: 0.5rem;
+  --shadow-card: 0 8px 26px rgb(33 24 49 / 6%);
+  --space-section: clamp(3.75rem, 7vw, 6.25rem);
+} */
+
+@theme inline {
+  /* ========================================
+     BRAND PURPLE
+  ======================================== */
+  --color-brand-50: #F5F0FE;
+  --color-brand-100: #E9DDFB;
+  --color-brand-200: #DCCAF8;
+  --color-brand-300: #C0A1F2;
+  --color-brand-400: #A77BED;
+  --color-brand-500: #9A63EE;
+  --color-brand-600: #8547DD;
+  --color-brand-700: #7542C8;
+  --color-brand-800: #5C329E;
+  --color-brand-900: #462676;
+  --color-brand-950: #2E194E;
+
+  /* ========================================
+     PLUM / DARK BRAND
+  ======================================== */
+  --color-plum-500: #2B1D3B;
+  --color-plum-600: #241830;
+  --color-plum-700: #1B1228;
+  --color-plum-800: #160E20;
+  --color-plum-900: #100A18;
+
+  /* ========================================
+     NEUTRAL / SURFACE
+  ======================================== */
+  --color-neutral-0: #FFFFFF;
+  --color-neutral-50: #F8F6FC;
+  --color-neutral-100: #F1EDF7;
+  --color-neutral-200: #E8E2F1;
+  --color-neutral-300: #D8D0E2;
+  --color-neutral-400: #A49BAF;
+  --color-neutral-500: #797182;
+  --color-neutral-600: #5F5968;
+  --color-neutral-700: #403A49;
+  --color-neutral-900: #211D27;
+
+  /* ========================================
+     SEMANTIC COLOURS
+  ======================================== */
+  --color-primary: var(--color-brand-500);
+  --color-primary-hover: var(--color-brand-600);
+  --color-primary-active: var(--color-brand-700);
+  --color-primary-soft: var(--color-brand-50);
+  --color-primary-muted: var(--color-brand-100);
+
+  --color-background: var(--color-neutral-0);
+  --color-background-soft: var(--color-neutral-50);
+  --color-background-muted: var(--color-neutral-100);
+  --color-surface: var(--color-neutral-0);
+  --color-surface-alt: var(--color-neutral-50);
+
+  --color-heading: var(--color-neutral-900);
+  --color-text: var(--color-neutral-700);
+  --color-text-muted: var(--color-neutral-600);
+  --color-text-subtle: var(--color-neutral-500);
+
+  --color-border: var(--color-neutral-200);
+  --color-border-strong: var(--color-neutral-300);
+  --color-focus: var(--color-brand-500);
+
+  /* ========================================
+     STATUS COLOURS
+     For forms, notifications and admin states
+  ======================================== */
+  --color-success: #16845B;
+  --color-success-soft: #EAF7F0;
+
+  --color-warning: #A66A12;
+  --color-warning-soft: #FFF5E5;
+
+  --color-danger: #C53B50;
+  --color-danger-soft: #FFF0F2;
+
+  --color-info: #6750A4;
+  --color-info-soft: #F1EDFA;
+
+  /* ========================================
+     SHADOWS
+  ======================================== */
+  --shadow-soft: 0 2px 10px rgb(33 29 39 / 4%);
+  --shadow-card: 0 8px 26px rgb(33 24 49 / 6%);
+  --shadow-elevated: 0 16px 40px rgb(33 24 49 / 10%);
+  --shadow-purple: 0 8px 24px rgb(154 99 238 / 18%);
+}
+
+:root {
+  color-scheme: light;
+
+  /* ========================================
+     BRAND
+  ======================================== */
+  --color-ink: #211D27;
+  --color-ink-soft: #5F5968;
+
+  --color-navy: #2B1D3B;
+  --color-navy-deep: #1B1228;
+
+  --color-gold: #9A63EE;
+  --color-gold-hover: #8547DD;
+
+  /* ========================================
+     PRIMARY
+  ======================================== */
+  --color-primary: #9A63EE;
+  --color-primary-hover: #8547DD;
+  --color-primary-active: #7542C8;
+  --color-primary-soft: #F5F0FE;
+  --color-primary-muted: #E9DDFB;
+
+  /* ========================================
+     BACKGROUNDS
+  ======================================== */
+  --color-paper: #F8F6FC;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F1EDF7;
+
+  /* ========================================
+     TEXT
+  ======================================== */
+  --color-heading: #211D27;
+  --color-text: #403A49;
+  --color-text-muted: #5F5968;
+  --color-muted: #797182;
+
+  /* ========================================
+     BORDERS AND INTERACTION
+  ======================================== */
+  --color-line: #E8E2F1;
+  --color-border-strong: #D8D0E2;
+  --color-focus: #9A63EE;
+
+  /* ========================================
+     STATUS
+  ======================================== */
+  --color-success: #16845B;
+  --color-success-soft: #EAF7F0;
+
+  --color-warning: #A66A12;
+  --color-warning-soft: #FFF5E5;
+
+  --color-danger: #C53B50;
+  --color-danger-soft: #FFF0F2;
+
+  --color-info: #6750A4;
+  --color-info-soft: #F1EDFA;
+
+  /* ========================================
+     TYPOGRAPHY
+  ======================================== */
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-body: var(--font-inter), Arial, sans-serif;
+  --font-arabic-body: var(--font-arabic), var(--font-inter), Arial, sans-serif;
+
+  /* ========================================
+     LAYOUT
+  ======================================== */
+  --container-width: 76rem;
+  --radius-card: 0.75rem;
+  --radius-button: 0.5rem;
+
+  --shadow-soft: 0 2px 10px rgb(33 29 39 / 4%);
+  --shadow-card: 0 8px 26px rgb(33 24 49 / 6%);
+  --shadow-elevated: 0 16px 40px rgb(33 24 49 / 10%);
+  --shadow-purple: 0 8px 24px rgb(154 99 238 / 18%);
+
+  --space-section: clamp(3.75rem, 7vw, 6.25rem);
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; background: var(--color-surface); }
+body { margin: 0; color: var(--color-ink); background: var(--color-surface); font-family: var(--font-body); text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+html[dir="rtl"] body { font-family: var(--font-arabic-body); }
+button, input, select, textarea { font: inherit; }
+a { -webkit-tap-highlight-color: transparent; }
+img, svg { max-width: 100%; }
+::selection { background: rgb(154 99 238 / 24%); }
+:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+
+.container-shell { width: min(calc(100% - 2.5rem), var(--container-width)); margin-inline: auto; }
+.eyebrow { margin: 0; color: var(--color-gold); font-size: .72rem; font-weight: 700; letter-spacing: .13em; line-height: 1.5; text-transform: uppercase; }
+.text-balance { text-wrap: balance; }
+.text-pretty { text-wrap: pretty; }
+
+.site-hero { position: relative; overflow: hidden; background: var(--color-navy-deep); color: #fff; }
+.site-hero::after { position: absolute; inset-block: 0; inset-inline-end: 0; width: min(24vw, 22rem); border-inline-start: 1px solid rgb(255 255 255 / 7%); content: ""; pointer-events: none; }
+.site-hero__inner { position: relative; z-index: 1; padding-block: clamp(4.5rem, 9vw, 7.5rem); }
+.site-hero__eyebrow { color: #C8B0F2; }
+.site-hero__title { max-width: 58rem; margin: 1.25rem 0 0; font-family: var(--font-heading); font-size: clamp(2.6rem, 6vw, 5.1rem); font-weight: 500; letter-spacing: -.035em; line-height: 1.04; }
+.site-hero__description { max-width: 46rem; margin: 1.5rem 0 0; color: rgb(255 255 255 / 76%); font-size: clamp(1rem, 1.4vw, 1.15rem); line-height: 1.85; }
+.site-hero__actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+
+.button { display: inline-flex; min-height: 3rem; align-items: center; justify-content: center; border: 1px solid transparent; border-radius: var(--radius-button); padding: .75rem 1.15rem; font-size: .875rem; font-weight: 650; line-height: 1.3; text-decoration: none; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease; }
+.button--primary { background: var(--color-gold); color: #172a37; }
+.button--primary:hover { background: var(--color-gold-hover); }
+.button--secondary { border-color: rgb(255 255 255 / 30%); background: transparent; color: white; }
+.button--secondary:hover { border-color: rgb(255 255 255 / 65%); background: rgb(255 255 255 / 6%); }
+
+.content-section { background: var(--color-surface); color: var(--color-ink); }
+.content-section--soft { background: var(--color-paper); }
+.content-section--dark { background: var(--color-navy); color: white; }
+.content-section__inner { padding-block: var(--space-section); }
+.section-title { max-width: 54rem; margin: .8rem 0 0; font-family: var(--font-heading); font-size: clamp(1.9rem, 3.4vw, 3rem); font-weight: 500; letter-spacing: -.025em; line-height: 1.15; }
+.content-section__body { margin-top: 2rem; }
+.content-section--dark .eyebrow { color: #C8B0F2; }
+.content-section--dark .section-title { color: white; }
+.info-card { display: flex; align-items: flex-start; gap: 1rem; min-width: 0; border: 1px solid var(--color-line); border-radius: var(--radius-card); background: var(--color-surface); padding: 1.5rem; box-shadow: var(--shadow-card); }
+.info-card__number { display: inline-flex; width: 2rem; height: 2rem; flex: 0 0 auto; align-items: center; justify-content: center; border: 1px solid #E7DCF5; border-radius: 50%; background: #F5F0FE; color: #6C3BB6; font-size: .8rem; font-weight: 700; }
+.info-card__title { margin: 0; color: var(--color-ink); font-size: 1.05rem; font-weight: 700; line-height: 1.4; }
+.info-card__description { margin-top: .6rem; color: var(--color-ink-soft); font-size: .9rem; line-height: 1.8; }
+.page-cta { background: var(--color-navy-deep); color: white; }
+.page-cta__inner { display: flex; align-items: center; justify-content: space-between; gap: 2.5rem; padding-block: clamp(3.5rem, 6vw, 5.25rem); }
+.page-cta__eyebrow { color: #C8B0F2; }
+.page-cta__title { max-width: 48rem; margin: .8rem 0 0; font-family: var(--font-heading); font-size: clamp(1.8rem, 3.4vw, 2.75rem); font-weight: 500; line-height: 1.15; }
+.page-cta__description { max-width: 43rem; margin: 1rem 0 0; color: rgb(255 255 255 / 74%); font-size: .95rem; line-height: 1.8; }
+
+/* Existing catalogue visualizations */
+.hero-grid { background-image: linear-gradient(rgb(255 255 255 / 3%) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 3%) 1px, transparent 1px); background-size: 48px 48px; mask-image: linear-gradient(to bottom, black, transparent 88%); }
+.hero-art-fade { background: linear-gradient(to right, rgb(11 34 49 / 80%), transparent); }
+html[dir="rtl"] .hero-art-fade { background: linear-gradient(to left, rgb(11 34 49 / 80%), transparent); }
+.rtl-flip { transform-origin: center; }
+html[dir="rtl"] .rtl-flip { transform: scaleX(-1); }
+[id] { scroll-margin-top: 6rem; }
+
+@media (max-width: 640px) {
+  .container-shell { width: min(calc(100% - 1.5rem), var(--container-width)); }
+  .site-hero::after { display: none; }
+  .site-hero__title { max-width: 100%; }
+  .page-cta__inner { align-items: flex-start; flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
+
+html[dir="rtl"] .site-hero__title,
+html[dir="rtl"] .section-title,
+html[dir="rtl"] .page-cta__title {
+  font-family: var(--font-arabic-body);
+  letter-spacing: 0;
+}
+
+
+
+
+
+
+/* back to top button */
+/* Back-to-top entrance animation */
+@keyframes backToTopIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.92);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.back-to-top {
+  animation: backToTopIn 220ms ease-out both;
+}
+
+/* Subtle arrow movement on hover */
+.back-to-top-icon {
+  transition: transform 220ms ease;
+}
+
+.back-to-top:hover .back-to-top-icon {
+  transform: translateY(-2px);
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .back-to-top {
+    animation: none;
+  }
+
+  .back-to-top-icon {
+    transition: none;
+  }
+}

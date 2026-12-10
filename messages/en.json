@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "title": "AlAini — Trusted Arabic Knowledge Infrastructure for AI",
+    "description": "Arabic academic and specialist content for AI training, retrieval, and evaluation, sourced through publishers and rights holders with title-level permissions."
+  },
+  "brand": {
+    "name": "AlAinI",
+    "tagline": "Arabic knowledge infrastructure for AI",
+    "logoAlt": "AlAini official logo"
+  },
+  "nav": {
+    "primaryLabel": "Primary navigation",
+    "about": "About",
+    "datasets": "Knowledge Collections",
+    "solutions": "Solutions",
+    "licensing": "Licensing",
+    "compliance": "Rights & Provenance",
+    "resources": "Resources",
+    "partners": "Publishers",
+    "contact": "Contact",
+    "openMenu": "Menu",
+    "closeMenu": "Close navigation menu"
+  },
+  "common": {
+    "requestAccess": "Request Access",
+    "contactUs": "Contact Us",
+    "learnMore": "Learn More",
+    "viewAll": "View All Partners",
+    "switchToArabic": "Switch to Arabic",
+    "skipToContent": "Skip to main content"
+  },
+  "hero": {
+    "title": "The Trusted Arabic Knowledge Infrastructure for AI",
+    "description": "AlAinI connects AI developers, enterprises, and research institutions with Arabic academic and specialist content sourced through publishers and rights holders. We help teams identify relevant material and secure permission to use it for model training, retrieval, or evaluation.",
+    "primaryAction": "Explore Knowledge Collections",
+    "secondaryAction": "Partner With AlAinI",
+    "artAlt": "Glowing Arabic letter data cube surrounded by trust and compliance indicators"
+  },
+  "stats": [
+    {
+      "value": "31,320",
+      "label": "Estimated title–publisher records",
+      "note": "June 2026 catalogue snapshot",
+      "icon": "book"
+    },
+    {
+      "value": "242",
+      "label": "Publishers and rights holders",
+      "note": "represented in the snapshot",
+      "icon": "partners"
+    },
+    {
+      "value": "95.75%",
+      "label": "Arabic or inferred Arabic",
+      "note": "of records in the snapshot",
+      "icon": "languages"
+    },
+    {
+      "value": "13",
+      "label": "Subject categories",
+      "note": "represented in the catalogue",
+      "icon": "brain"
+    },
+    {
+      "value": "1,330",
+      "label": "Remaining records",
+      "note": "language breakdown not identified",
+      "icon": "shield"
+    }
+  ],
+  "intro": {
+    "eyebrow": "Arabic data, ready for responsible AI",
+    "title": "Licensed Arabic Data for AI innovation",
+    "description": "AlAini provides curated, rights-cleared Arabic content for AI models, applications and research."
+  },
+  "solutions": {
+    "title": "Our licensing solutions",
+    "items": [
+      {
+        "title": "Model Training",
+        "description": "High-quality Arabic datasets licensed for foundation-model training, adaptation and fine-tuning.",
+        "icon": "brain"
+      },
+      {
+        "title": "RAG / Retrieval",
+        "description": "Relevant, trustworthy Arabic content for retrieval-augmented generation, search and assistants.",
+        "icon": "search"
+      },
+      {
+        "title": "Evaluation & Benchmarking",
+        "description": "Curated datasets for evaluation, benchmarking, safety testing and model performance analysis.",
+        "icon": "chart"
+      }
+    ]
+  },
+  "trust": {
+    "title": "Built on trust and compliance",
+    "items": [
+      "Ownership verification",
+      "AI rights authorization",
+      "Third-party rights review",
+      "Provenance and traceability",
+      "Lifecycle governance and compliance"
+    ],
+    "cardTitle": "Ethical AI starts with trusted data.",
+    "cardDescription": "AlAini keeps legal compliance, licensing evidence and content provenance connected at every step."
+  },
+  "aboutPage": {
+    "meta": {
+      "title": "About AlAini — Trusted Arabic Knowledge Infrastructure",
+      "description": "Learn how AlAini connects Arabic publishers and rights holders with AI developers through responsible, traceable knowledge licensing."
+    },
+    "hero": {
+      "eyebrow": "About AlAini",
+      "title": "Building the Trusted Arabic Knowledge Infrastructure for AI",
+      "description": "AlAini connects the depth of Arabic publishing with the future of artificial intelligence—making authoritative Arabic knowledge accessible through responsible, rights-cleared licensing.",
+      "statement": "Licensed. Traceable. Built for AI.",
+      "imageAlt": "Arabic data cube representing trusted knowledge infrastructure"
+    },
+    "why": {
+      "eyebrow": "Why AlAini exists",
+      "title": "Arabic knowledge is vast. Access to trusted, licensable Arabic knowledge for AI is not.",
+      "paragraphs": [
+        "The Arab world has produced generations of valuable knowledge across science, law, medicine, engineering, education, history, language, culture and the humanities.",
+        "Yet much of this knowledge remains fragmented across publishers, formats and rights holders, making responsible access difficult for organizations developing artificial intelligence."
+      ],
+      "highlight": "AlAini was created to bridge that gap.",
+      "closing": "We work with publishers and rights holders to identify, organize and license authoritative Arabic publications for appropriate AI applications—while preserving provenance, ownership and licensing integrity."
+    },
+    "origin": {
+      "eyebrow": "Where AlAini comes from",
+      "paragraphs": [
+        "AlAini was established through University Book House (UBH), a UAE academic publishing and distribution organization operating since 1986.",
+        "Decades of working with publishers, universities and knowledge institutions across the region provided the foundation for a new challenge: enabling trusted Arabic knowledge to participate responsibly in the age of artificial intelligence."
+      ],
+      "highlight": "AlAini brings that publishing and rights experience into a dedicated infrastructure for AI knowledge licensing.",
+      "timeline": [
+        {
+          "label": "1986",
+          "description": "Publishing heritage",
+          "icon": "calendar"
+        },
+        {
+          "label": "Publisher Network",
+          "description": "Arabic knowledge & rights holders",
+          "icon": "users"
+        },
+        {
+          "label": "AlAini",
+          "description": "Rights & provenance infrastructure",
+          "icon": "eye"
+        },
+        {
+          "label": "AI",
+          "description": "Training · Retrieval · Evaluation",
+          "icon": "cpu"
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "What AlAini actually does",
+      "title": "From Publications to Trusted AI Knowledge",
+      "items": [
+        {
+          "title": "Source",
+          "description": "We work with publishers and rights holders to identify authoritative Arabic knowledge suitable for AI applications.",
+          "icon": "search"
+        },
+        {
+          "title": "Verify",
+          "description": "Ownership, licensing authority and applicable AI usage rights are reviewed at the appropriate level.",
+          "icon": "shield"
+        },
+        {
+          "title": "Structure",
+          "description": "Content and metadata are organized and formatted according to the requirements of the intended AI use case.",
+          "icon": "layers"
+        },
+        {
+          "title": "License",
+          "description": "Knowledge is licensed for defined applications such as model training, retrieval/RAG, evaluation and benchmarking.",
+          "icon": "file-pen"
+        }
+      ]
+    },
+    "difference": {
+      "eyebrow": "The AlAini difference",
+      "title": "We don’t believe the future of Arabic AI should be built on provenance-blind data.",
+      "accent": "AlAini’s approach begins with the source.",
+      "items": [
+        {
+          "title": "Ownership Verification",
+          "description": "Who owns the content?",
+          "icon": "user-check"
+        },
+        {
+          "title": "AI Rights Authorization",
+          "description": "What uses can be licensed?",
+          "icon": "shield"
+        },
+        {
+          "title": "Third-Party Rights Review",
+          "description": "Are additional rights contained within the work?",
+          "icon": "file-key"
+        },
+        {
+          "title": "Provenance & Traceability",
+          "description": "Where did the knowledge originate?",
+          "icon": "fingerprint"
+        },
+        {
+          "title": "Lifecycle Governance",
+          "description": "How is licensed content governed over time?",
+          "icon": "refresh"
+        }
+      ]
+    },
+    "mission": {
+      "eyebrow": "Our mission",
+      "title": "To make authoritative Arabic knowledge responsibly accessible to the technologies shaping the future.",
+      "description": "We aim to create an enduring bridge between the Arabic publishing ecosystem and artificial intelligence—one that recognizes the value of knowledge, respects intellectual property and enables responsible innovation.",
+      "icon": "target"
+    },
+    "vision": {
+      "eyebrow": "Our vision",
+      "title": "A future where Arabic knowledge is a foundational part of global AI.",
+      "description": "Arabic should not simply be a language that AI can communicate in. Its accumulated knowledge, scholarship and intellectual heritage should contribute to what intelligent systems can understand, retrieve and learn from.",
+      "icon": "eye"
+    },
+    "ecosystem": {
+      "eyebrow": "The AlAini ecosystem",
+      "title": "One infrastructure. Two sides of the knowledge economy.",
+      "publishersTitle": "Publishers & rights holders",
+      "publishers": [
+        "Arabic publishers",
+        "Academic institutions",
+        "Knowledge organizations",
+        "Content owners"
+      ],
+      "platformTitle": "AlAini",
+      "platformDescription": "Rights · Provenance · Structure · Licensing",
+      "aiTitle": "AI & technology",
+      "ai": [
+        "AI developers",
+        "Foundation model companies",
+        "Research institutions",
+        "Government AI programs",
+        "Enterprise knowledge systems"
+      ]
+    },
+    "cta": {
+      "title": "Building Arabic AI starts with trusted Arabic knowledge.",
+      "description": "Whether you are developing AI or stewarding valuable Arabic intellectual property, AlAini provides a bridge between knowledge and technology.",
+      "partnerLabel": "Partner With AlAini"
+    }
+  },
+  "partners": {
+    "title": "Our publishing partners",
+    "description": "Partnering with leading publishers and knowledge institutions across the Arab world.",
+    "items": [
+      {
+        "name": "King Faisal Center",
+        "image": "/images/partners/2.png",
+        "alt": "King Faisal Center logo"
+      },
+      {
+        "name": "Obeikan Publishing",
+        "image": "/images/partners/obekan-bookstore-seeklogo.png",
+        "alt": "Obeikan Publishing logo"
+      },
+      {
+        "name": "University Book House",
+        "image": "/images/partners/ubhg.webp",
+        "alt": "University Book House logo"
+      },
+      {
+        "name": "Omdurman Islamic University",
+        "image": "/images/partners/1.svg",
+        "alt": "Omdurman Islamic University logo"
+      },
+      {
+        "name": "Al Manahij",
+        "image": "/images/partners/daralmanahij.webp",
+        "alt": "Al Manahij logo"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to power your Arabic AI with trusted knowledge?",
+    "description": "Join AI innovators building useful, responsible and culturally aware Arabic experiences."
+  },
+  "footer": {
+    "description": "A trusted infrastructure for licensing, governing and delivering Arabic knowledge to AI systems.",
+    "company": "Company",
+    "data": "Data & Solutions",
+    "legal": "Trust & Legal",
+    "resources": "Resources",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "licensing": "Licensing",
+    "compliance": "Rights & Provenance",
+    "rights": "All rights reserved."
+  }
+}
