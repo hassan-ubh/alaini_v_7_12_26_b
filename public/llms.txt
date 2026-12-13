@@ -1,0 +1,30 @@
+# AlAinI
+
+> AlAinI is an Arabic knowledge infrastructure initiative created by University Book House. It connects AI developers, enterprises, and research institutions with Arabic academic and specialist content sourced through publishers and rights holders.
+
+## What AlAinI does
+
+- Helps AI developers, enterprises, and research institutions identify relevant Arabic academic and specialist publications.
+- Supports discussions about permissions for model training, retrieval-augmented generation, search, and evaluation use cases.
+- Organizes catalogue information by subject, language, publisher, and available metadata.
+- Works with publishers and rights holders to establish source provenance and permitted uses at title or collection level.
+
+## Main website sections
+
+- [About AlAinI](https://www.alaini.ae/en/about)
+- [Solutions](https://www.alaini.ae/en/solutions)
+- [Knowledge Collections](https://www.alaini.ae/en/collections)
+- [Publishers and Rights Holders](https://www.alaini.ae/en/publishers)
+- [Rights and Provenance](https://www.alaini.ae/en/rights-provenance)
+- [Licensing](https://www.alaini.ae/en/licensing)
+- [Contact](https://www.alaini.ae/en/contact)
+
+## Important qualifications
+
+- Catalogue figures shown on the website may include sample or dated reference data. They should not be interpreted as confirmation that every title is available or cleared for every AI use.
+- Permissions, scope, delivery format, and permitted uses must be confirmed for each proposed engagement with the relevant rights holder.
+- The website is informational and does not itself grant a content licence.
+
+## Languages
+
+The website is available in English and Arabic. Arabic pages use right-to-left presentation.
