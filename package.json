@@ -7,12 +7,14 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "data:import": "node scripts/import-books.mjs",
+    "data:import": "tsx scripts/import-books.ts",
+    "data:import:file": "tsx scripts/import-books.ts --input data/source/books.xlsx --output data/generated",
+    "test:import": "tsx scripts/test-import-fixtures.ts",
     "db:admin:migrate": "node --env-file=.env.local scripts/migrate-admin.mjs",
     "db:catalogue:migrate": "node --env-file=.env.local scripts/migrate-catalogue.mjs",
     "admin:create": "node --env-file=.env.local scripts/create-admin.mjs",
     "typecheck": "tsc --noEmit",
-    "check": "npm run lint && npm run typecheck && npm run build"
+    "check": "npm run lint && npm run typecheck && npm run test:import && npm run build"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",
@@ -34,7 +36,8 @@
     "eslint": "^9.0.0",
     "eslint-config-next": "16.3.1",
     "tailwindcss": "^4.1.0",
-    "typescript": "^5.9.0"
+    "typescript": "^5.9.0",
+    "tsx": "^4.20.0"
   },
   "engines": {
     "node": ">=20.9.0"

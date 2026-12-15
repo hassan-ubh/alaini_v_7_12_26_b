@@ -210,11 +210,11 @@ const navKeys = [
 export function Header({ locale, dictionary }: HeaderProps) {
   const isArabic = locale === "ar";
 
-const pathname = usePathname();
-const currentPath = pathname?.replace(/\/+$/, "") || "";
+  const pathname = usePathname();
+  const currentPath = pathname?.replace(/\/+$/, "") || "";
 
-const isActiveRoute = (href: string) =>
-  currentPath === href || currentPath.startsWith(`${href}/`);
+  const isActiveRoute = (href: string) =>
+    currentPath === href || currentPath.startsWith(`${href}/`);
 
   const items = navKeys.map(([key, route]) => ({
     label: dictionary.nav[key],
@@ -234,14 +234,9 @@ const isActiveRoute = (href: string) =>
       />
 
       <div className="container-shell relative flex min-h-[76px] items-center justify-between gap-5 py-2.5">
-
         {/* Brand */}
         <div className="shrink-0">
-          <Logo
-            alt={dictionary.brand.logoAlt}
-            compact
-            locale={locale}
-          />
+          <Logo alt={dictionary.brand.logoAlt} compact locale={locale} />
         </div>
 
         {/* Desktop navigation */}
@@ -251,31 +246,33 @@ const isActiveRoute = (href: string) =>
         >
           <ul className="flex items-center gap-0.5 xl:gap-1">
             {items.map((item) => {
-  const isActive = isActiveRoute(item.href);
+              const isActive = isActiveRoute(item.href);
 
-  return (
-    <li key={item.href}>
-      <Link
-        href={item.href}
-        aria-current={isActive ? "page" : undefined}
-        className={`group relative inline-flex items-center justify-center whitespace-nowrap rounded-lg px-2.5 py-2.5 text-[12px] font-medium transition-colors duration-200 xl:px-3 ${
-          isActive
-            ? "bg-white/[0.07] text-[var(--color-gold)]"
-            : "text-white/65 hover:bg-white/[0.055] hover:text-white"
-        } focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)]`}
-      >
-        {item.label}
+              return (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    aria-current={isActive ? "page" : undefined}
+                    className={`group relative inline-flex items-center justify-center whitespace-nowrap rounded-lg px-2.5 py-2.5 text-[12px] font-medium transition-colors duration-200 xl:px-3 ${
+                      isActive
+                        ? "bg-white/[0.07] text-[var(--color-gold)]"
+                        : "text-white/65 hover:bg-white/[0.055] hover:text-white"
+                    } focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)]`}
+                  >
+                    {item.label}
 
-        <span
-          aria-hidden="true"
-          className={`absolute inset-x-3 bottom-1 h-px origin-center bg-[var(--color-gold)] transition-transform duration-200 ${
-            isActive ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"
-          }`}
-        />
-      </Link>
-    </li>
-  );
-})}
+                    <span
+                      aria-hidden="true"
+                      className={`absolute inset-x-3 bottom-1 h-px origin-center bg-[var(--color-gold)] transition-transform duration-200 ${
+                        isActive
+                          ? "scale-x-100"
+                          : "scale-x-0 group-hover:scale-x-100"
+                      }`}
+                    />
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
         </nav>
 

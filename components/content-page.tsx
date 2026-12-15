@@ -1,70 +1,44 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 
-/** Shared editorial page primitives. Keep visual changes here and in globals.css. */
-// export function ContentHero({
-//   eyebrow,
-//   title,
-//   description,
-//   actions,
-//   variant = "platform",
-// }: {
-//   eyebrow: string;
-//   title: string;
-//   description: string;
-//   actions?: ReactNode;
-//   variant?: "platform" | "about" | "solutions" | "publishers" | "rights" | "licensing" | "contact";
-// }) {
-//   return (
-//     <section className={`site-hero site-hero--${variant}`} data-hero-variant={variant}>
-//       <div className="container-shell site-hero__inner">
-//         <p className="eyebrow site-hero__eyebrow">{eyebrow}</p>
-//         <h1 className="site-hero__title text-balance">{title}</h1>
-//         <p className="site-hero__description">{description}</p>
-//         {actions ? <div className="site-hero__actions">{actions}</div> : null}
-//       </div>
-//     </section>
-//   );
-// }
+export function ContentHero({
+  eyebrow,
+  title,
+  description,
+  actions,
+  variant = "platform",
+}: {
+  eyebrow: string;
+  title: string;
+  description: string;
+  actions?: ReactNode;
+  variant?: "platform" | "about" | "solutions" | "publishers" | "rights" | "licensing" | "contact";
+}) {
+  return (
+    <section
+      className={`site-hero site-hero--${variant}`}
+      data-hero-variant={variant}
+    >
+      <div className="container-shell site-hero__inner">
+        <p className="eyebrow site-hero__eyebrow">{eyebrow}</p>
 
-// export function ContentHero({
-//   eyebrow,
-//   title,
-//   description,
-//   actions,
-//   variant = "platform",
-// }: {
-//   eyebrow: string;
-//   title: string;
-//   description: string;
-//   actions?: ReactNode;
-//   variant?: "platform" | "about" | "solutions" | "publishers" | "rights" | "licensing" | "contact";
-// }) {
-//   return (
-//     <section
-//       className={`site-hero site-hero--${variant}`}
-//       data-hero-variant={variant}
-//     >
-//       <div className="container-shell site-hero__inner">
-//         <p className="eyebrow site-hero__eyebrow">{eyebrow}</p>
+        <h1 className="site-hero__title text-balance">
+          {title}
+        </h1>
 
-//         <h1 className="site-hero__title text-balance">
-//           {title}
-//         </h1>
+        <p className="site-hero__description">
+          {description}
+        </p>
 
-//         <p className="site-hero__description">
-//           {description}
-//         </p>
-
-//         {actions ? (
-//           <div className="site-hero__actions">
-//             {actions}
-//           </div>
-//         ) : null}
-//       </div>
-//     </section>
-//   );
-// }
+        {actions ? (
+          <div className="site-hero__actions">
+            {actions}
+          </div>
+        ) : null}
+      </div>
+    </section>
+  );
+}
 
 export function ActionLink({
   href,
