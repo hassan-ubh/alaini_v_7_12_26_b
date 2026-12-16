@@ -298,9 +298,9 @@ useEffect(() => {
                 {isArabic ? "التوزيع" : "Distribution"}
               </span>
 
-              <span className="text-xs font-semibold tabular-nums text-[var(--color-heading)]">
+              {/* <span className="text-xs font-semibold tabular-nums text-[var(--color-heading)]">
                 <AnimatedMetric value={`${percent.toFixed(1)}%`} locale={locale} />
-              </span>
+              </span> */}
             </div>
 
             <div

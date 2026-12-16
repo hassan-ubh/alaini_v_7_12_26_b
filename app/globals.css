@@ -902,7 +902,7 @@ nav,
 /* ========================================
    CONTENT SECTIONS
 ======================================== */
-
+/* 
 .content-section {
   position: relative;
   max-width: 100%;
@@ -944,12 +944,12 @@ nav,
 
 .content-section--dark .section-title {
   color: #FFFFFF;
-}
+} */
 
 /* ========================================
    INFORMATION CARDS
 ======================================== */
-
+/* 
 .info-card {
   display: flex;
   min-width: 0;
@@ -990,12 +990,12 @@ nav,
   color: var(--color-ink-soft);
   font-size: 0.9rem;
   line-height: 1.8;
-}
+} */
 
 /* ========================================
    CALL TO ACTION
 ======================================== */
-
+/* 
 .page-cta {
   position: relative;
   max-width: 100%;
@@ -1031,7 +1031,7 @@ nav,
   color: rgb(255 255 255 / 74%);
   font-size: 0.95rem;
   line-height: 1.8;
-}
+} */
 
 /* ========================================
    CATALOGUE VISUALIZATIONS

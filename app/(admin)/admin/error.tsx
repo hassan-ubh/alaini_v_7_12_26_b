@@ -26,7 +26,7 @@ export default function AdminError({
         </h1>
 
         <p className="mt-4 text-slate-600">
-          We couldn't load the administration page.
+          We couldn&apos;t load the administration page.
           Please try again.
         </p>
 

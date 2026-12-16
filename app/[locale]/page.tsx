@@ -2199,47 +2199,6 @@ export default async function HomePage({ params }: PageProps) {
     <main id="main-content" dir={isArabic ? "rtl" : "ltr"}>
       {/* HERO */}
 
-      {/* <section className="site-hero site-hero--platform">
-        <div className="container-shell site-hero__inner">
-          <div className="max-w-4xl">
-            <p className="site-hero__eyebrow eyebrow">
-              {t.eyebrow}
-            </p>
-
-            <h1 className="site-hero__title text-balance">
-              {renderHighlightedTitle(t.title, t.highlightWord)}
-            </h1>
-
-            <p className="site-hero__description">
-              {t.description}
-            </p>
-
-            <div className="site-hero__actions">
-              <PrimaryLink href={`${base}/collections`}>
-                {t.explore}
-              </PrimaryLink>
-
-              <PrimaryLink href={`${base}/publishers`} secondary>
-                {t.partner}
-              </PrimaryLink>
-            </div>
-          </div>
-        </div>
-
-        <div className="relative z-[1] border-t border-white/10 bg-white/[0.025]">
-          <div className="container-shell flex flex-col gap-2 py-5 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
-            <p className="text-xs font-semibold text-white/85">
-              {t.signal}
-            </p>
-            <p className="text-xs leading-5 text-white/50">
-              {t.signalText}
-            </p>
-          </div>
-        </div>
-      </section> */}
-
-      {/* HERO */}
-
       <ContentHero
         locale={locale}
         variant="platform"

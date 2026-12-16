@@ -278,6 +278,7 @@ function SectionHeading({
 
 import { ContentHero } from "@/components/content-hero";
 import { DistributionFloatingDock } from "@/components/collections/DistributionFloatingDock";
+import { FloatingActions } from "@/components/ui/FloatingActions";
 
 function FeatureCard({
   icon: Icon,
@@ -547,6 +548,7 @@ export default async function CollectionsPage({ params }: PageProps) {
   const locale = localeParam as Locale;
   const t = copy[locale];
   const isArabic = locale === "ar";
+  const base = `/${locale}`;
 
   const liveSummary = await getCurrentCatalogueSummary();
   const isSampleData = !liveSummary;
@@ -709,6 +711,33 @@ export default async function CollectionsPage({ params }: PageProps) {
         title={t.title}
         description={t.description}
         highlightWord={t.highlightWord}
+        actions={
+          <>
+            <Link
+              href={`${base}/contact`}
+              className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[var(--color-primary)] px-5 py-3 text-sm font-semibold text-white shadow-[var(--shadow-purple)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[var(--color-primary-hover)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] motion-reduce:transform-none"
+            >
+              {t.request}
+              <ArrowUpRightIcon
+                size={16}
+                aria-hidden="true"
+                className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+              />
+            </Link>
+
+            <Link
+              href={`${base}/licensing`}
+              className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/[0.04] px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:border-white/40 hover:bg-white/[0.09] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] motion-reduce:transform-none"
+            >
+              {t.licensing}
+              <ArrowUpRightIcon
+                size={16}
+                aria-hidden="true"
+                className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+              />
+            </Link>
+          </>
+        }
       />
 
       <section
@@ -790,21 +819,30 @@ export default async function CollectionsPage({ params }: PageProps) {
           One provider controls all distribution
           components below.
       ========================================== */}
-      <CollectionsDistributionProvider>
-        {/* Single global Count / Share toggle */}
-        {/* <div className="container-shell flex justify-end bg-white pt-8">
-          <DistributionViewToggle locale={locale} />
-        </div> */}
 
-        {/* Subject categories */}
+      {/* Single global Count / Share toggle */}
+
+      <CollectionsDistributionProvider>
         <section className="bg-white py-20 sm:py-24">
           <div className="container-shell">
-            <div className="mb-10">
-              <SectionHeading
-                eyebrow={t.subjectsEyebrow}
-                title={t.subjectsTitle}
-                description={t.subjectsDescription}
-              />
+            <div className="mb-10 flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+              {/* Section title */}
+              <div className="min-w-0 flex-1">
+                <SectionHeading
+                  eyebrow={t.subjectsEyebrow}
+                  title={t.subjectsTitle}
+                  description={t.subjectsDescription}
+                />
+              </div>
+
+              {/* Distribution dock */}
+
+              <div
+                id="distribution-dock-anchor"
+                className="shrink-0 self-start sm:self-center"
+              >
+                <DistributionFloatingDock locale={locale} />
+              </div>
             </div>
 
             <CategoryOverview locale={locale} categories={categories} />
@@ -1046,7 +1084,7 @@ export default async function CollectionsPage({ params }: PageProps) {
             </ScrollReveal>
           </div>
         </section>
-        <DistributionFloatingDock locale={locale} />
+        {/* <FloatingActions locale={locale} /> */}
       </CollectionsDistributionProvider>
       {/* ==========================================
           GLOBAL DISTRIBUTION VIEW END
