@@ -35,6 +35,7 @@ import DistributionList from "@/components/collections/DistriutionList";
 import { DistributionViewToggle } from "@/components/collections/distribution-view-toggle";
 
 type IconComponent = typeof BookOpenIcon;
+export const dynamic = "force-dynamic";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
